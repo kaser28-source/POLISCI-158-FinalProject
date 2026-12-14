@@ -15,3 +15,9 @@ The final series consists of 89 manually reassessed and 67 carried-forward v2.1 
 Percentages are Informative divided by applicable responses; only Not Applicable is excluded, and none occur. Primary fields are problem, benefits and outputs; data is secondary. Case-level responses are not independent systems. The sample is descriptive, and the source text does not prove the truth of agency statements.
 
 The existing site also retains historical URLs `codebook.pdf` (v2.1), `research_primary_judgments.csv`, `pilot_reassessment.csv`, `inventory_extract.csv`, and `reproduce_summary.py` for continuity. These are legacy materials, not the v2.2 final series; use the files listed above and `verify.py` to reproduce the final results.
+
+## Original v2.2 manual verification interface
+
+The ZIP includes `manual_verification_v2_2/`, a self-contained copy of the original interface, its inputs, and the original saved review state. See that folder's README for portable launch and import instructions. The interface runs locally and does not independently validate classifications.
+
+`original-progress.json` records 89 reassessed judgments, 50 retained judgments, and 17 pending spot checks. Those 17 checks were not performed. Their earlier v2.1 judgments were carried forward when the separate final series was finalized. `final_classifications.json` remains the authoritative final series; the progress file is the earlier, unfinalized review state. The original interface cannot import the final series because it rejects a finalized export while spot checks remain pending. It has not been modified to bypass that rule.

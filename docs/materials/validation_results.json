@@ -1,0 +1,1942 @@
+{
+  "schema": "manual-descriptive-results-v1",
+  "description": "v2.2 is a mixed reassessed and v2.1 carry-forward series; unperformed spot checks are not reviewed.",
+  "rate_definition": "Informative / (all judgments minus Not Applicable); Partial, Unknown and Conflicting Evidence remain in the denominator.",
+  "primary_fields": [
+    "problem_solved",
+    "benefits",
+    "system_outputs"
+  ],
+  "secondary_fields": [
+    "data_description"
+  ],
+  "source_sha256": {
+    "progress": "8e96480cb78b6da5bbbb6493cfad76b7421e04bd72ce8358a5e8d458673df90f",
+    "finalized": "49fb06b40d6383d2dfc936d9e903f7fc3979e245bada901979c85413a890dceb",
+    "initial_manual": "2989ad292c3d0eecd45e863c606c98c7a4777b45b918b55daf2a6cd1af2623de",
+    "impact_audit": "d664b73cd711f95bc257f9c36eafe43fc341bbb4638d06071c45a790e9669a9a",
+    "codebook_v2_2": "92ab3fdc51ca374c2ddf6334faaa4ebf6f1e965191ffc53055b4e2d2f347278f"
+  },
+  "judgment_preservation": {
+    "compared": 156,
+    "identical": 156
+  },
+  "review_status_counts": {
+    "reassessed": 89,
+    "retained": 50,
+    "pending_spot_check": 17
+  },
+  "procedural_modification": {
+    "type": "omit_unperformed_random_spot_checks",
+    "rationale": "The manual assessor decided to conduct no further manual reassessments or the additional randomized manual spot checks.",
+    "recorded_at": "2026-12-13T04:58:29.638299+00:00",
+    "source_progress_sha256": "8e96480cb78b6da5bbbb6493cfad76b7421e04bd72ce8358a5e8d458673df90f",
+    "interpretation": "Pending spot checks were not performed; their unchanged v2.1 judgments are carried forward. The original selection protocol remains recorded in the impact audit."
+  },
+  "groups": {
+    "overall": {
+      "versions": {
+        "v2.1": {
+          "judgments": 156,
+          "classification_counts": {
+            "Informative": 88,
+            "Partial": 32,
+            "Unknown": 36,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 88,
+          "applicable_denominator": 156,
+          "informativeness_rate": 0.5641025641025641
+        },
+        "v2.2": {
+          "judgments": 156,
+          "classification_counts": {
+            "Informative": 99,
+            "Partial": 29,
+            "Unknown": 28,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 99,
+          "applicable_denominator": 156,
+          "informativeness_rate": 0.6346153846153846
+        }
+      },
+      "change_percentage_points": 7.051282051282048,
+      "transitions": {
+        "Informative": {
+          "Informative": 81,
+          "Partial": 7,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 13,
+          "Partial": 17,
+          "Unknown": 2,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 5,
+          "Partial": 5,
+          "Unknown": 26,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "primary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 117,
+          "classification_counts": {
+            "Informative": 75,
+            "Partial": 24,
+            "Unknown": 18,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 75,
+          "applicable_denominator": 117,
+          "informativeness_rate": 0.6410256410256411
+        },
+        "v2.2": {
+          "judgments": 117,
+          "classification_counts": {
+            "Informative": 86,
+            "Partial": 21,
+            "Unknown": 10,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 86,
+          "applicable_denominator": 117,
+          "informativeness_rate": 0.7350427350427351
+        }
+      },
+      "change_percentage_points": 9.401709401709402,
+      "transitions": {
+        "Informative": {
+          "Informative": 71,
+          "Partial": 4,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 11,
+          "Partial": 12,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 4,
+          "Partial": 5,
+          "Unknown": 9,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "secondary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 13,
+            "Partial": 8,
+            "Unknown": 18,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 13,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.3333333333333333
+        },
+        "v2.2": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 13,
+            "Partial": 8,
+            "Unknown": 18,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 13,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.3333333333333333
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 10,
+          "Partial": 3,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 5,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 17,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "field:problem_solved": {
+      "versions": {
+        "v2.1": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 22,
+            "Partial": 8,
+            "Unknown": 9,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 22,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.5641025641025641
+        },
+        "v2.2": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 27,
+            "Partial": 7,
+            "Unknown": 5,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 27,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.6923076923076923
+        }
+      },
+      "change_percentage_points": 12.82051282051282,
+      "transitions": {
+        "Informative": {
+          "Informative": 21,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 5,
+          "Partial": 2,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 4,
+          "Unknown": 4,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "field:benefits": {
+      "versions": {
+        "v2.1": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 25,
+            "Partial": 6,
+            "Unknown": 8,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 25,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.6410256410256411
+        },
+        "v2.2": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 31,
+            "Partial": 3,
+            "Unknown": 5,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 31,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.7948717948717948
+        }
+      },
+      "change_percentage_points": 15.384615384615374,
+      "transitions": {
+        "Informative": {
+          "Informative": 23,
+          "Partial": 2,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 5,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 3,
+          "Partial": 0,
+          "Unknown": 5,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "field:system_outputs": {
+      "versions": {
+        "v2.1": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 28,
+            "Partial": 10,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 28,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.717948717948718
+        },
+        "v2.2": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 28,
+            "Partial": 11,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 28,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.717948717948718
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 27,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 1,
+          "Partial": 9,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "field:data_description": {
+      "versions": {
+        "v2.1": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 13,
+            "Partial": 8,
+            "Unknown": 18,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 13,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.3333333333333333
+        },
+        "v2.2": {
+          "judgments": 39,
+          "classification_counts": {
+            "Informative": 13,
+            "Partial": 8,
+            "Unknown": 18,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 13,
+          "applicable_denominator": 39,
+          "informativeness_rate": 0.3333333333333333
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 10,
+          "Partial": 3,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 5,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 17,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:overall": {
+      "versions": {
+        "v2.1": {
+          "judgments": 36,
+          "classification_counts": {
+            "Informative": 26,
+            "Partial": 8,
+            "Unknown": 2,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 26,
+          "applicable_denominator": 36,
+          "informativeness_rate": 0.7222222222222222
+        },
+        "v2.2": {
+          "judgments": 36,
+          "classification_counts": {
+            "Informative": 32,
+            "Partial": 3,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 32,
+          "applicable_denominator": 36,
+          "informativeness_rate": 0.8888888888888888
+        }
+      },
+      "change_percentage_points": 16.666666666666664,
+      "transitions": {
+        "Informative": {
+          "Informative": 25,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 5,
+          "Partial": 2,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 2,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:primary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 27,
+          "classification_counts": {
+            "Informative": 21,
+            "Partial": 5,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 21,
+          "applicable_denominator": 27,
+          "informativeness_rate": 0.7777777777777778
+        },
+        "v2.2": {
+          "judgments": 27,
+          "classification_counts": {
+            "Informative": 25,
+            "Partial": 1,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 25,
+          "applicable_denominator": 27,
+          "informativeness_rate": 0.9259259259259259
+        }
+      },
+      "change_percentage_points": 14.814814814814813,
+      "transitions": {
+        "Informative": {
+          "Informative": 21,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 3,
+          "Partial": 1,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:secondary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 5,
+            "Partial": 3,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 5,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.5555555555555556
+        },
+        "v2.2": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 2,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.7777777777777778
+        }
+      },
+      "change_percentage_points": 22.22222222222222,
+      "transitions": {
+        "Informative": {
+          "Informative": 4,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:problem_solved": {
+      "versions": {
+        "v2.1": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 3,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.6666666666666666
+        },
+        "v2.2": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 8,
+            "Partial": 0,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 8,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.8888888888888888
+        }
+      },
+      "change_percentage_points": 22.22222222222222,
+      "transitions": {
+        "Informative": {
+          "Informative": 6,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 0,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:benefits": {
+      "versions": {
+        "v2.1": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 1,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.7777777777777778
+        },
+        "v2.2": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 9,
+            "Partial": 0,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 9,
+          "applicable_denominator": 9,
+          "informativeness_rate": 1.0
+        }
+      },
+      "change_percentage_points": 22.22222222222222,
+      "transitions": {
+        "Informative": {
+          "Informative": 7,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:system_outputs": {
+      "versions": {
+        "v2.1": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 8,
+            "Partial": 1,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 8,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.8888888888888888
+        },
+        "v2.2": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 8,
+            "Partial": 1,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 8,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.8888888888888888
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 8,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DHS:data_description": {
+      "versions": {
+        "v2.1": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 5,
+            "Partial": 3,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 5,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.5555555555555556
+        },
+        "v2.2": {
+          "judgments": 9,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 2,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 9,
+          "informativeness_rate": 0.7777777777777778
+        }
+      },
+      "change_percentage_points": 22.22222222222222,
+      "transitions": {
+        "Informative": {
+          "Informative": 4,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:overall": {
+      "versions": {
+        "v2.1": {
+          "judgments": 64,
+          "classification_counts": {
+            "Informative": 47,
+            "Partial": 9,
+            "Unknown": 8,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 47,
+          "applicable_denominator": 64,
+          "informativeness_rate": 0.734375
+        },
+        "v2.2": {
+          "judgments": 64,
+          "classification_counts": {
+            "Informative": 48,
+            "Partial": 10,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 48,
+          "applicable_denominator": 64,
+          "informativeness_rate": 0.75
+        }
+      },
+      "change_percentage_points": 1.5625,
+      "transitions": {
+        "Informative": {
+          "Informative": 43,
+          "Partial": 4,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 4,
+          "Partial": 5,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 1,
+          "Unknown": 6,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:primary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 48,
+          "classification_counts": {
+            "Informative": 40,
+            "Partial": 6,
+            "Unknown": 2,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 40,
+          "applicable_denominator": 48,
+          "informativeness_rate": 0.8333333333333334
+        },
+        "v2.2": {
+          "judgments": 48,
+          "classification_counts": {
+            "Informative": 42,
+            "Partial": 6,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 42,
+          "applicable_denominator": 48,
+          "informativeness_rate": 0.875
+        }
+      },
+      "change_percentage_points": 4.1666666666666625,
+      "transitions": {
+        "Informative": {
+          "Informative": 37,
+          "Partial": 3,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 4,
+          "Partial": 2,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:secondary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 3,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.4375
+        },
+        "v2.2": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 4,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.375
+        }
+      },
+      "change_percentage_points": -6.25,
+      "transitions": {
+        "Informative": {
+          "Informative": 6,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 3,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 6,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:problem_solved": {
+      "versions": {
+        "v2.1": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 12,
+            "Partial": 3,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 12,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.75
+        },
+        "v2.2": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 13,
+            "Partial": 3,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 13,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.8125
+        }
+      },
+      "change_percentage_points": 6.25,
+      "transitions": {
+        "Informative": {
+          "Informative": 11,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 2,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:benefits": {
+      "versions": {
+        "v2.1": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 14,
+            "Partial": 1,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 14,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.875
+        },
+        "v2.2": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 15,
+            "Partial": 1,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 15,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.9375
+        }
+      },
+      "change_percentage_points": 6.25,
+      "transitions": {
+        "Informative": {
+          "Informative": 13,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:system_outputs": {
+      "versions": {
+        "v2.1": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 14,
+            "Partial": 2,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 14,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.875
+        },
+        "v2.2": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 14,
+            "Partial": 2,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 14,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.875
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 13,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 1,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "HHS:data_description": {
+      "versions": {
+        "v2.1": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 3,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.4375
+        },
+        "v2.2": {
+          "judgments": 16,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 4,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 16,
+          "informativeness_rate": 0.375
+        }
+      },
+      "change_percentage_points": -6.25,
+      "transitions": {
+        "Informative": {
+          "Informative": 6,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 3,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 6,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:overall": {
+      "versions": {
+        "v2.1": {
+          "judgments": 56,
+          "classification_counts": {
+            "Informative": 15,
+            "Partial": 15,
+            "Unknown": 26,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 15,
+          "applicable_denominator": 56,
+          "informativeness_rate": 0.26785714285714285
+        },
+        "v2.2": {
+          "judgments": 56,
+          "classification_counts": {
+            "Informative": 19,
+            "Partial": 16,
+            "Unknown": 21,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 19,
+          "applicable_denominator": 56,
+          "informativeness_rate": 0.3392857142857143
+        }
+      },
+      "change_percentage_points": 7.142857142857145,
+      "transitions": {
+        "Informative": {
+          "Informative": 13,
+          "Partial": 2,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 4,
+          "Partial": 10,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 2,
+          "Partial": 4,
+          "Unknown": 20,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:primary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 42,
+          "classification_counts": {
+            "Informative": 14,
+            "Partial": 13,
+            "Unknown": 15,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 14,
+          "applicable_denominator": 42,
+          "informativeness_rate": 0.3333333333333333
+        },
+        "v2.2": {
+          "judgments": 42,
+          "classification_counts": {
+            "Informative": 19,
+            "Partial": 14,
+            "Unknown": 9,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 19,
+          "applicable_denominator": 42,
+          "informativeness_rate": 0.4523809523809524
+        }
+      },
+      "change_percentage_points": 11.904761904761907,
+      "transitions": {
+        "Informative": {
+          "Informative": 13,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 4,
+          "Partial": 9,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 2,
+          "Partial": 4,
+          "Unknown": 9,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:secondary": {
+      "versions": {
+        "v2.1": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 1,
+            "Partial": 2,
+            "Unknown": 11,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 1,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.07142857142857142
+        },
+        "v2.2": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 0,
+            "Partial": 2,
+            "Unknown": 12,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 0,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.0
+        }
+      },
+      "change_percentage_points": -7.142857142857142,
+      "transitions": {
+        "Informative": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 11,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:problem_solved": {
+      "versions": {
+        "v2.1": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 4,
+            "Partial": 2,
+            "Unknown": 8,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 4,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.2857142857142857
+        },
+        "v2.2": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 4,
+            "Unknown": 4,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.42857142857142855
+        }
+      },
+      "change_percentage_points": 14.285714285714285,
+      "transitions": {
+        "Informative": {
+          "Informative": 4,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 1,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 3,
+          "Unknown": 4,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:benefits": {
+      "versions": {
+        "v2.1": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 4,
+            "Partial": 4,
+            "Unknown": 6,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 4,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.2857142857142857
+        },
+        "v2.2": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 7,
+            "Partial": 2,
+            "Unknown": 5,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 7,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.5
+        }
+      },
+      "change_percentage_points": 21.42857142857143,
+      "transitions": {
+        "Informative": {
+          "Informative": 3,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 3,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 1,
+          "Partial": 0,
+          "Unknown": 5,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:system_outputs": {
+      "versions": {
+        "v2.1": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 7,
+            "Unknown": 1,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.42857142857142855
+        },
+        "v2.2": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 6,
+            "Partial": 8,
+            "Unknown": 0,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 6,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.42857142857142855
+        }
+      },
+      "change_percentage_points": 0.0,
+      "transitions": {
+        "Informative": {
+          "Informative": 6,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 7,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    },
+    "DOE:data_description": {
+      "versions": {
+        "v2.1": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 1,
+            "Partial": 2,
+            "Unknown": 11,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 1,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.07142857142857142
+        },
+        "v2.2": {
+          "judgments": 14,
+          "classification_counts": {
+            "Informative": 0,
+            "Partial": 2,
+            "Unknown": 12,
+            "Not Applicable": 0,
+            "Conflicting Evidence": 0
+          },
+          "informative": 0,
+          "applicable_denominator": 14,
+          "informativeness_rate": 0.0
+        }
+      },
+      "change_percentage_points": -7.142857142857142,
+      "transitions": {
+        "Informative": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Partial": {
+          "Informative": 0,
+          "Partial": 1,
+          "Unknown": 1,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Unknown": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 11,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Not Applicable": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        },
+        "Conflicting Evidence": {
+          "Informative": 0,
+          "Partial": 0,
+          "Unknown": 0,
+          "Not Applicable": 0,
+          "Conflicting Evidence": 0
+        }
+      }
+    }
+  }
+}

@@ -1,20 +1,17 @@
-# Research materials and replication
+# Replication materials
 
-## Provenance and interpretation
+This package reproduces the final descriptive tabulation. Run `python3 verify.py` with Python 3; no packages or account are required. The script checks source hashes, joins all four exact field texts to the 39-case sample, tabulates results and checks Table 3 and Figure 1. When run in the website tree it also verifies the displayed data and browser payload. It does not independently recode disclosures or generate new classifications.
 
-The [official OMB inventory](https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory) provides the source and grounding documents. The 39-record `inventory_extract.csv` contains agency, identifiers, names, four target fields, and one-based record ordinals from the frozen consolidated 2025 OMB inventory. Contact details and unrelated records are excluded. The original snapshot's SHA-256 is `a62721202ca4b110ce3c53ffdb688d05ad27a35971a7afda4f1179b2493e31d0`. Each displayed response was checked against the frozen snapshot. This establishes what the snapshot says, not that all agency-original documents match or that claims are true.
+- `omb_snapshot.csv`: original public 2025 consolidated OMB snapshot, including public agency contact fields; SHA-256 a62721202ca4b110ce3c53ffdb688d05ad27a35971a7afda4f1179b2493e31d0.
+- `filtered_39_cases.csv`: selected frozen cases and fields; original one-based OMB record ordinals.
+- `codebook.md` and accompanying instructions, schema and calibration examples: codebook v2.2.
+- `initial_ai_assisted_classifications.csv`: historical AI-assisted classifications for the 117 primary fields across the full frame; `preliminary_website_assessments.json` preserves the earlier website artifact. Neither is the final result.
+- `final_classifications.json`: authoritative v2.2 final judgments, notes, statuses and retention rationales. Some records do not have an individual justification; do not infer one.
+- `impact_audit.json` and `validation_results.json`: review selection and final validation results.
+- `final_submission/`: final submission tables, figure, source data, notes and validation summary.
 
-The [v2.1 codebook](codebook.pdf) is also available as [Markdown](codebook.md), together with its referenced public grounding documents in `sources/`. `research_primary_judgments.csv` preserves 117 primary judgments. `pilot_reassessment.csv` preserves 72 pilot judgments, including the 18 secondary ones. The site data file separates original responses, classifications, rationales, origins, earlier pilot labels, and review status. Earlier pilot labels used a different coding scheme and are not directly comparable. Twenty-one non-pilot data-description labels are new website assessments, not revisions of existing research findings. Two data-description fields, OMB2025-0090 and OMB2025-0112, have unresolved Informative versus Partial automated assessments. No human review or adjudication is claimed. AI also assisted with site code, explanatory text, diagnostic questions, and hypothetical templates.
+The final series consists of 89 manually reassessed and 67 carried-forward v2.1 classifications. The assessor decided not to perform 17 selected randomized spot checks or conduct further reassessment; their earlier classifications were carried forward. The selection remains documented in the impact audit. These 17 are not reviewed spot checks, and the final series is not an independent full-frame human recoding. A retention rationale records the impact screen; it is not independent validation of the initial label.
 
-The separate pilot reassessment was a new automated pass, but prior aggregate results were visible; it was not fully independent. The 21-case extension did not pass the pilot's fixed-sample evidence gate. A later same-model pass was also unblinded to earlier work; it is not independent human validation. HHS agency-original correspondence remains unverified, and two DOE blank versus N/A or NA discrepancies remain unresolved. Administrative task composition differs across agencies and may partly explain observed differences; the analysis does not control for it. The small pilot is not a national estimate. Informative means sufficiently specific under this codebook, not proven accurate or effective.
+Percentages are Informative divided by applicable responses; only Not Applicable is excluded, and none occur. Primary fields are problem, benefits and outputs; data is secondary. Case-level responses are not independent systems. The sample is descriptive, and the source text does not prove the truth of agency statements.
 
-## Reproduce checks and descriptive counts
-
-From the repository root, run:
-
-```sh
-python3 docs/materials/verify.py
-python3 docs/materials/reproduce_summary.py
-```
-
-The first checks all 156 field texts against the public extract, preserved primary and pilot classifications, identifiers, review status, and JavaScript payload. The second calculates primary counts from the saved judgments. These scripts reproduce integrity checks and descriptive calculations; they do not independently recode or validate the assessments. The four files under `sources/` are the grounding documents referenced by the codebook; the complete government inventory is deliberately not bundled.
+The existing site also retains historical URLs `codebook.pdf` (v2.1), `research_primary_judgments.csv`, `pilot_reassessment.csv`, `inventory_extract.csv`, and `reproduce_summary.py` for continuity. These are legacy materials, not the v2.2 final series; use the files listed above and `verify.py` to reproduce the final results.

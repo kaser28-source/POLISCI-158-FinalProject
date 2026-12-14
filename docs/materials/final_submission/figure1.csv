@@ -1,0 +1,17 @@
+agency,field,label,informative,denominator,percent
+DHS,problem_solved,Problem,8,9,88.89
+DHS,benefits,Benefits,9,9,100.00
+DHS,system_outputs,Outputs,8,9,88.89
+DHS,data_description,Secondary data,7,9,77.78
+HHS,problem_solved,Problem,13,16,81.25
+HHS,benefits,Benefits,15,16,93.75
+HHS,system_outputs,Outputs,14,16,87.50
+HHS,data_description,Secondary data,6,16,37.50
+DOE,problem_solved,Problem,6,14,42.86
+DOE,benefits,Benefits,7,14,50.00
+DOE,system_outputs,Outputs,6,14,42.86
+DOE,data_description,Secondary data,0,14,0.00
+All Agencies,problem_solved,Problem,27,39,69.23
+All Agencies,benefits,Benefits,31,39,79.49
+All Agencies,system_outputs,Outputs,28,39,71.79
+All Agencies,data_description,Secondary data,13,39,33.33
